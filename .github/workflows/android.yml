@@ -45,9 +45,7 @@ jobs:
         echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/28.0.12433566" >> "$GITHUB_ENV"  
   
     - name: Copy customization template  
-      run: |  
-        cp src/android/app/provider-customization.properties.example \  
-           src/android/app/provider-customization.properties  
+      run:  cp src/android/app/provider-customization.properties.example src/android/app/provider-customization.properties 
   
     - name: Build native dependencies  
       run: |  
